@@ -30,7 +30,7 @@ But, as with many other hackers, Claude stole that obsession from me.
 
 ## Claudepocalypse
 
-[James Randall](https://www.jamesdrandall.com/posts/the_thing_i_loved_has_changed/) wrote about this feeling more eloquently than I can, so I'll be brief. We started using Claude at my day job late in 2025 and it gave me an existential panic attack. My superpower has always been persistence and excellent debugging skills and understanding _more_ of the stack than my peers -- but now Claude can do it faster and more thoroughly. I started to feel like a relic of the past.
+[James Randall](https://www.jamesdrandall.com/posts/the_thing_i_loved_has_changed/) wrote about this feeling more eloquently than I can, so I'll be brief. We started using Claude at my day job late in 2025 and it gave me an existential panic attack. My superpower has always been persistence and excellent debugging skills and understanding _more_ of the stack than many care to -- but now Claude can do it faster and more thoroughly. I started to feel like a relic of the past.
 
 I took a break from Natalie for most of 2026 and focused on my photography hobby instead.
 
